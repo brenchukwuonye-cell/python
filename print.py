@@ -1,0 +1,7 @@
+print("Hello, World!")
+print("My name is Brendan.")
+print("I like playing Basketball")
+print(1+1)
+print(200+10)
+print(10*8)
+print(14/7)
